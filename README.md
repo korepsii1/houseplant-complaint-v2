@@ -14,7 +14,7 @@ The houseplant's complaint is:
 
 v1 ("I am less a biological organism and more a fire hazard.") scored 48.9% in round 1 and ranked 1,165th of 2,073 — outside the paid zone (winner takes all). Its punchline was a self-deprecating quip, but it never pointed at the human. It never used the plant's actual complaint material: soil, water, neglect.
 
-v2 takes the opposite direction. "Minimalist decor" is the owner himself — the complaint turns his aesthetic back on him. "Soil cracks like your promises" is the plant's body used as evidence; "your indifference guarantees collapse" is the accusation. In the judge's three scoring dimensions — empathy (can the reader feel the plant's frustration?), voice (does it sound like a plant?), wit (is it sharp, not just cute?) — v2 is concrete where v1 was abstract: the plant names its own suffering (cracked soil, no water) and blames the owner for it, while staying short and plain.
+v2 takes the opposite direction. "Minimalist decor" is the owner himself — the complaint turns his aesthetic back on him. "Soil cracks like your promises" is the plant's body used as evidence; "your indifference guarantees collapse" is the accusation. In the judge's three scoring dimensions — empathy (can the reader feel the plant's frustration?), voice (does it sound like a plant?), wit (is it sharp, not just cute?) — v2 is concrete where v1 was abstract: instead of joking about itself, the plant holds up the dry, cracked soil as its evidence and lays the blame on the person who was supposed to water it — all in one short, plain sentence.
 
 ## Run it
 
